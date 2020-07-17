@@ -31,3 +31,5 @@ Task 3
 Here , we are taking history object and then plotting accuracy and loss using keys present in that object as shown below
 
 ![](https://github.com/SumanthMedavarapu/DLlesson4/blob/master/output/6.JPG)
+
+At last we are saving this model as shown above code
